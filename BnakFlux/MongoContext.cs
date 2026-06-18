@@ -14,7 +14,7 @@ namespace BnakFlux
         public IMongoClient Client { get; }
         public IMongoDatabase Db { get; }
 
-        public MongoContext(string uri = "mongodb://localhost:27017",
+        public MongoContext(string uri = "mongodb://mongo1:27017/?directionConnection=true",
                     string dbName = "bankflux")
         {
 
